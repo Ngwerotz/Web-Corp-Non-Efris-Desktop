@@ -1,0 +1,18 @@
+{
+  "name": "Web Corporation",
+  "short_name": "Web Corp",
+  "description": "Offline-capable till for desktop and POS terminals.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#F5F3F0",
+  "theme_color": "#D80100",
+  "icons": [
+    {
+      "src": "brand/mark.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
